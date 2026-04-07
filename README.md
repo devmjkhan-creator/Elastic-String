@@ -1,16 +1,49 @@
-# React + Vite
+# Elastic String React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive UI experiment built with React and Vite.
 
-Currently, two official plugins are available:
+This project demonstrates a smooth elastic string effect that responds to mouse dragging. The string stretches dynamically with user interaction and naturally bounces back on release, creating a realistic and engaging motion experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+. Interactive mouse drag effect
+. Smooth elastic stretching animation
+. Natural bounce-back motion
+. Responsive user interaction
+. Clean React component structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+. React
+. Vite
+. JavaScript
+. TailwindCSS
+. GSAP
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+Follow these steps to run the project locally.
+
+### Clone the repository
+
+git clone https://github.com/devmjkhan-creator/Elastic-String.git
+
+### Navigate to project folder
+
+cd Elastic-String
+
+### Install dependencies
+
+npm install
+
+### Start development server
+
+npm run dev
+
+## Project Purpose
+
+This project was built as a frontend interaction experiment to explore motion-based UI design and create interfaces that feel more natural and alive.
+
+## Author
+MaryamDev
+Frontend Developer | React Developer
